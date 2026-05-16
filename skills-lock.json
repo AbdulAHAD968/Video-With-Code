@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-panel": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/agent-panel/SKILL.md",
+      "computedHash": "0b13570cadffdf4ed142cc775fe12e93c9d5bd4c721675f707c9c603e2f81580"
+    },
+    "agentic-harness-design": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/agentic-harness-design/SKILL.md",
+      "computedHash": "768254ad1fcaf7160505e4ccbc663648bb4472d315a067d0e1ca5778838cd84f"
+    },
+    "css-animations": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/css-animations/SKILL.md",
+      "computedHash": "80290740f4844883ff9f8d3ad602f706a3a79614700f6c1d8c199c20c774948e"
+    },
+    "debug-production-renders": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/debug-production-renders/SKILL.md",
+      "computedHash": "118df5b59d293a42d9ea92819e0473248033d92b6ab2c07d3e86732ba060b220"
+    },
+    "deployments": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/deployments/SKILL.md",
+      "computedHash": "2b6c4d7341c8ae8e652e1c516bd373f514b111ec3e2f51c52f9a331d63ae4a82"
+    },
+    "diagnostic-logs": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/diagnostic-logs/SKILL.md",
+      "computedHash": "8e34aaa8af6ee723ce9b81e4258616c3a5b790e6942e09d944d21939a7f16431"
+    },
+    "editor-gui": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/editor-gui/SKILL.md",
+      "computedHash": "f087002ad9d81b323039331fab15736c81a164f3594799eb8af016573d8cb71e"
+    },
+    "ef-agent-panel": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ef-agent-panel/SKILL.md",
+      "computedHash": "0ebde3b125443dce58c9e8033df89b548a12c3b322469610a70f1a6b089f6388"
+    },
+    "elements-new-package": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/elements-new-package/SKILL.md",
+      "computedHash": "4eff7b20ad9e249eb696a3a38755527e323dd2089fbfae660346c5339584cb23"
+    },
+    "hero-demo": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/hero-demo/SKILL.md",
+      "computedHash": "ff116c886b3ac521078f2923f1bc44f2802a7f66445df29ada09fdf0262b42e9"
+    },
+    "linear-cli": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/linear-cli/SKILL.md",
+      "computedHash": "f4369f3df0b7b9998248f5581733634bda1aa729e839852410b4aa3e7be75228"
+    },
+    "monorepo-setup-git": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/monorepo-setup-git/SKILL.md",
+      "computedHash": "98f7eb3b40535b29c774e7fc4fc47e8126b006410a47c7b77359d62dd9224e46"
+    },
+    "monorepo-setup-worktrees": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/monorepo-setup-worktrees/SKILL.md",
+      "computedHash": "42e9d6dbaacbce8338ed64d412453f66c16f12b956aa9b761be7b57286febaba"
+    },
+    "otel-relay-query": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/otel-relay-query/SKILL.md",
+      "computedHash": "d266e91b35d9b82c878e0ece330d2a8cc95894a6bd1202ed15329197515f78ec"
+    },
+    "performance-regression-testing": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/performance-regression-testing/SKILL.md",
+      "computedHash": "a36d2a8d3b1e0791d8ee620f0662b211a81796fbf7b3652691c767ec797a2111"
+    },
+    "poly-pizza-api": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/poly-pizza-api/SKILL.md",
+      "computedHash": "d13c676a45c38471b294414f9d89e2c0d0a43391bad764db681ed3e091c80d0d"
+    },
+    "profile-tests": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/profile-tests/SKILL.md",
+      "computedHash": "666ab5a4557401aca8e063e0ac203dd8c506cf83e98704aec3e008064642577c"
+    },
+    "shadow-dom-overlay-insertion": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/shadow-dom-overlay-insertion/SKILL.md",
+      "computedHash": "90007f241c9d74ed9b7b2dae6b8ea0e4f364c5bab5667c2e99ff1599f07ca0be"
+    },
+    "skills-creation": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/skills-creation/SKILL.md",
+      "computedHash": "a37d160bcdaadfa2a24cacda43df64b0d226b0814a2a98cee18f2be1a75333be"
+    },
+    "skills-docs": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/skills-docs/SKILL.md",
+      "computedHash": "5039014bad093880c806d9213e6035e6e578ef08aba7bf9c6bcbc790fb0e70d1"
+    },
+    "swiss-bauhaus-design": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/swiss-bauhaus-design/SKILL.md",
+      "computedHash": "c25a320bd4670e9053a4baed819653e784503e3dfdd13e806365c7d8281c4e38"
+    },
+    "threejs-compositions": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/threejs-compositions/SKILL.md",
+      "computedHash": "fcbde08470dd2a963aea11ebf80d417987585b1d974f76f86d1b4fba300e4980"
+    },
+    "update-skills-docs": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/update-skills-docs/SKILL.md",
+      "computedHash": "f711ab63f12cbcbfc935c111bee2585b76eeed33c142d9abcf3601bddd0b44df"
+    },
+    "video-analysis": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/video-analysis/SKILL.md",
+      "computedHash": "7076fe94de26995c23fe1a35301555f24cfea911b3f3223c93ef5ce616f91860"
+    },
+    "visual-regression-testing": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/visual-regression-testing/SKILL.md",
+      "computedHash": "9bcd90ead3de477d93118183b646ab7e3ffd113a3a341fc91cdc5cf34ecad252"
+    },
+    "visual-thinking": {
+      "source": "editframe/skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/visual-thinking/SKILL.md",
+      "computedHash": "8ca5feaad2f49dd41aae390e6879a2eeb37ebd09a52d52e20a202a626ee9f58f"
+    }
+  }
+}
